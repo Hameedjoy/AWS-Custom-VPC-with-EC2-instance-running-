@@ -12,14 +12,8 @@ I Configured VPC Name( MY VPC LAB ), IPv4 CIDR to be ( 10.0.0.0/16 ) and enabled
 ## 2. Public Subnet Creation
 
 I created a public subnet and associated it with my custom VPC.
-
-Configuration:
-
-- Subnet Type: Public
-- IPv4 CIDR: 10.0.0.0/24
-- Availability Zone: Manually selected
-- Auto-assign Public IPv4: Enabled
-
+I Configured Subnet Type to be (Public), IPv4 CIDR to be (10.0.0.0/24), I manually selected availability Zone, and enabled auto-assign Public IPv4.
+![Public Subnet](Public%20Subnet%20%28%20My%20VPC%20LAB%20%29.jpg)
 The public subnet is designed to host resources that require direct internet connectivity through an Internet Gateway.
 
 3. Private Subnet Creation
