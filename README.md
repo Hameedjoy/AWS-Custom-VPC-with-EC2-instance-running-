@@ -2,17 +2,14 @@
 
 I manually created and configured a VPC with public and private subnet, understand subnet CIDR allocation,create and attach an Internet gateway, configure public and private route tables and launch an EC2 Bastion Server in the public subnet. Create a NAT Gateway for private subnet outbound connectivity.
 
-1. VPC Creation
+## 1. VPC Creation
 
 I manually created a VPC using the VPC only option rather than the VPC and more wizard.
+I Configured VPC Name( MY VPC LAB ), IPv4 CIDR to be ( 10.0.0.0/16 ) and enabled DNS Hostnames
 
-Configuration:
+![My VPC LAB Details](My%20VPC%20LAB%20Details.jpg)
 
-- VPC Name: MY VPC LAB
-- IPv4 CIDR: 10.0.0.0/16
-- DNS Hostnames: Enabled
-
-2. Public Subnet Creation
+## 2. Public Subnet Creation
 
 I created a public subnet and associated it with my custom VPC.
 
