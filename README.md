@@ -16,7 +16,7 @@ I Configured Subnet Type to be (Public), IPv4 CIDR to be (10.0.0.0/24), I manual
 ![Public Subnet](Public%20Subnet%20%28%20My%20VPC%20LAB%20%29.jpg)
 The public subnet is designed to host resources that require direct internet connectivity through an Internet Gateway.
 
-3. Private Subnet Creation
+## 3. Private Subnet Creation
 
 I created a separate private subnet within the same VPC.
 
@@ -29,13 +29,13 @@ Configuration:
 
 The private subnet is designed to host resources that should not receive direct inbound internet connections.
 
-4. Internet Gateway Configuration
+## 4. Internet Gateway Configuration
 
 I created an Internet Gateway and attached it to MY VPC LAB.
 
 The Internet Gateway provides a connection between the VPC and the internet when the appropriate routing and security configurations are in place.
 
-5. Public Route Table Configuration
+## 5. Public Route Table Configuration
 
 I manually created a public route table and associated it with my custom VPC.
 
@@ -49,7 +49,7 @@ I associated the public route table with the public subnet.
 
 This allows resources in the public subnet with appropriate public IP addressing and security configurations to communicate with the internet.
 
-6. EC2 Bastion Server Deployment
+## 6. EC2 Bastion Server Deployment
 
 I launched an EC2 instance inside my public subnet to serve as a Bastion Server.
 
@@ -69,7 +69,7 @@ Instance configuration:
 
 The Bastion Server is intended to act as a controlled administrative entry point for accessing resources within the private network.
 
-7. NAT Gateway Creation
+## 7. NAT Gateway Creation
 
 I created a NAT Gateway within my custom VPC.
 
@@ -83,7 +83,7 @@ Configuration:
 
 The NAT Gateway provides outbound internet connectivity for resources in the private subnet without requiring those resources to have public IP addresses.
 
-8. Private Route Table Configuration
+## 8. Private Route Table Configuration
 
 I manually created a private route table and associated it with my custom VPC.
 
@@ -97,7 +97,7 @@ I associated the private route table with the private subnet.
 
 This configuration directs internet-bound traffic from the private subnet through the NAT Gateway.
 
-Network Architecture
+# Network Architecture
 
 The project follows a segmented network architecture consisting of:
 
@@ -109,15 +109,3 @@ The project follows a segmented network architecture consisting of:
 - One private route table.
 - One EC2 Bastion Server.
 - One public NAT Gateway.
-
-AWS Services Used
-
-AWS Service| Purpose
-Amazon VPC| Creates an isolated virtual network
-Subnets| Separates public and private resources
-Internet Gateway| Provides internet connectivity
-Route Tables| Controls network traffic routing
-Amazon EC2| Hosts the Bastion Server
-NAT Gateway| Provides outbound internet access to private resources
-Elastic IP| Provides a static public IPv4 address for the NAT Gateway
-Security Groups| Controls inbound and outbound instance traffic
