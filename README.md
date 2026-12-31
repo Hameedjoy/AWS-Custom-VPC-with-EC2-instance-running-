@@ -128,4 +128,4 @@ The project follows a segmented network architecture consisting of:
 
 # Project Resource Map
 
-![My VPC resource map ](My%20VPC%20LAB%20Details.jpg)
+![My VPC resource map ](My%20VPC%20LAB%20Resource%20Map.jpg)
